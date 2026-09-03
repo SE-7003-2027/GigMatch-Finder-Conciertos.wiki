@@ -4,7 +4,7 @@
 * [Stack Tecnológico](Tech-Stack)
 
 ### 🔌 Documentación de APIs
-* [Last.fm](API-Last.fm)
+* [Last.fm](https://github.com/SE-7003-2027/GigMatch-Finder-Conciertos.wiki.git)
 * [Spotify](API-Spotify)
 * [Ticketmaster](API-Ticketmaster)
 
