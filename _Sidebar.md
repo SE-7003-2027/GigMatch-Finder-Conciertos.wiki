@@ -1,5 +1,5 @@
 ### 🚀 Gestión del Proyecto
-* [Home](Home)
+* [Home](https://github.com/SE-7003-2027/GigMatch-Finder-Conciertos/wiki)
 * [Roles del Equipo](Roles)
 * [Stack Tecnológico](Tech-Stack)
 
