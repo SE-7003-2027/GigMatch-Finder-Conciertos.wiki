@@ -7,7 +7,7 @@ Nuestra aplicación analiza los artistas más escuchados del usuario (vía Spoti
 
 ## 🛠️ Stack Tecnológico 
 * **Frontend:** 
-* **Backend: **
+* **Backend:**
 * **Integraciones (APIs):** Spotify OAuth, Last.fm, Ticketmaster, IP-API.
 * **Metodología:** Scrum (Gestión en GitHub Projects).
 
