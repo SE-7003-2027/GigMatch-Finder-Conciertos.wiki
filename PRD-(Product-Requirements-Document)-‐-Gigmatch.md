@@ -1,7 +1,3 @@
-Este documento describe el "qué" y el "por qué" detrás de Gigmatch, enfocado en las necesidades del usuario y los objetivos del producto, sin profundizar en detalles de implementación técnica.
-
----
-
 ## 🛑 1. El Problema
 Actualmente, los amantes de la música pierden tiempo buscando manualmente si sus artistas favoritos tienen giras o conciertos próximos en su ciudad. Las plataformas de boletaje obligan al usuario a buscar artista por artista, lo que resulta en una experiencia tediosa y provoca que muchas personas se pierdan eventos en vivo simplemente por no enterarse a tiempo. 
 
