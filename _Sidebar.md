@@ -1,7 +1,7 @@
 ### 🚀 Gestión del Proyecto
 * [Home](https://github.com/SE-7003-2027/GigMatch-Finder-Conciertos/wiki)
 * [Stack Tecnológico](Tech-Stack)
-* [PRD - Gigmatch](Gigmatch-PRD)
+* [PRD - Gigmatch](https://github.com/SE-7003-2027/GigMatch-Finder-Conciertos/wiki/%F0%9F%93%84-PRD-(Product-Requirements-Document)-%E2%80%90-Gigmatch)
 
 ### 🔌 Documentación de APIs
 * [IP-API](IP-API)
