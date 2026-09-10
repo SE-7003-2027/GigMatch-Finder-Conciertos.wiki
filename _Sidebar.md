@@ -1,7 +1,7 @@
 ### 🚀 Gestión del Proyecto
 * [Home](https://github.com/SE-7003-2027/GigMatch-Finder-Conciertos/wiki)
-* [Roles del Equipo](Roles)
 * [Stack Tecnológico](Tech-Stack)
+* [PRD - Gigmatch](Gigmatch-PRD)
 
 ### 🔌 Documentación de APIs
 * [IP-API](IP-API)
