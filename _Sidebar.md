@@ -11,5 +11,5 @@
 
 ### 📐 Arquitectura & Diseño
 * [Historias de Usuario](Historias-de-Usuario)
-* [Diagramas UML](Diagramas-UML)
+* [Diagramas UML](Diagramas-UML-y-de-Arquitectura)
 * [Prototipo en Figma](Figma)
