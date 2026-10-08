@@ -14,3 +14,4 @@
 * [Historias de Usuario](Historias-de-Usuario)
 * [Diagramas UML](Diagramas-UML-y-de-Arquitectura)
 * [Prototipo en Figma](Figma)
+* [Guia de estilos](Guia-de-Estilos)
